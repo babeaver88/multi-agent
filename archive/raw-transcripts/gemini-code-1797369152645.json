@@ -1,0 +1,21 @@
+{
+  "task": "Compare 3 open-source multi-agent frameworks",
+  "provenance": "Unverified (generated from model prior knowledge without live web search in this turn)",
+  "frameworks": [
+    {
+      "name": "LangGraph",
+      "best_use_case": "Stateful, cyclic agent workflows requiring explicit graph-based control over transitions, branching, and human-in-the-loop checkpoints.",
+      "primary_limitation": "Higher boilerplate and steeper architectural learning curve compared to role-based wrappers; easy to over-engineer simple linear pipelines."
+    },
+    {
+      "name": "AutoGen",
+      "best_use_case": "Conversational multi-agent loops and code-execution workflows where iterative agent-to-agent critique and tool use solve open-ended problems.",
+      "primary_limitation": "Multi-turn agent chatter can become unpredictable in token consumption and termination behavior without strict stopping conditions."
+    },
+    {
+      "name": "CrewAI",
+      "best_use_case": "Rapidly prototyping role-based sequential or hierarchical task teams with minimal setup.",
+      "primary_limitation": "Opinionated abstractions around roles and tasks can feel restrictive when custom state routing or fine-grained execution control is needed."
+    }
+  ]
+}
